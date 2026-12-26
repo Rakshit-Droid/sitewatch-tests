@@ -1,0 +1,49 @@
+{
+  "now": 1798200000000,
+  "every": 5,
+  "lastRun": 1798199940000,
+  "stale": false,
+  "ownProblem": false,
+  "sites": [
+    {
+      "id": "shop",
+      "name": "Shop",
+      "url": "https://shop.example",
+      "pages": 2,
+      "status": "up",
+      "since": 1798100000000,
+      "checkedAt": 1798199940000,
+      "ms": 120,
+      "reason": null,
+      "checks": [
+        [1798199340000, 1, 110],
+        [1798199640000, 1, 135],
+        [1798199940000, 1, 120]
+      ],
+      "days": [["2026-12-25", 140, 0]],
+      "links": { "ok": 4, "unclear": 0, "waiting": 0, "broken": [] }
+    },
+    {
+      "id": "blog",
+      "name": "Blog",
+      "url": "https://blog.example",
+      "pages": 1,
+      "status": "down",
+      "since": 1798199640000,
+      "checkedAt": 1798199940000,
+      "ms": null,
+      "reason": "answered 503",
+      "checks": [
+        [1798199340000, 1, 90],
+        [1798199640000, 0, null],
+        [1798199940000, 0, null]
+      ],
+      "days": [["2026-12-25", 138, 2]],
+      "links": { "ok": 3, "unclear": 0, "waiting": 0, "broken": [] }
+    }
+  ],
+  "incidents": [
+    { "site": "Blog", "start": 1798199640000, "end": null, "page": "/", "reason": "answered 503" },
+    { "site": "Shop", "start": 1798000000000, "end": 1798000600000, "page": "/", "reason": "answered 500" }
+  ]
+}
