@@ -67,7 +67,6 @@ def test_sites_called_up_really_open(live_report):
     assert wrong == []
 
 
-@pytest.mark.xfail(reason="BUG-001: the portfolio is called down, but it works", strict=True, raises=AssertionError)
 def test_pages_called_down_really_fail(live_report):
     site_urls = {site["name"]: site["url"] for site in live_report["sites"]}
     down = [site_urls[i["site"]] + i["page"] for i in live_report["incidents"] if i["end"] is None]

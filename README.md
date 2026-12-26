@@ -8,7 +8,7 @@ SiteWatch tells people whether a site works. These tests check whether SiteWatch
 
 | Bug | Severity | Status |
 |---|---|---|
-| [SiteWatch says my portfolio is down, but it works](bugs/BUG-001-false-outage.md) | High | Open |
+| [SiteWatch says my portfolio is down, but it works](bugs/BUG-001-false-outage.md) | High | Fixed |
 | [Working links are called broken](bugs/BUG-002-false-broken-links.md) | Medium | Open |
 | [HEAD requests are refused](bugs/BUG-003-head-refused.md) | Low | Open |
 

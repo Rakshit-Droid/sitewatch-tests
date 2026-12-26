@@ -1,7 +1,7 @@
 # BUG-001: SiteWatch says the portfolio is down, but it works
 
 - **Severity:** High. Telling people whether a site works is SiteWatch's main job.
-- **Status:** Open
+- **Status:** Fixed on 26 December 2026. SiteWatch no longer checks the three redirect pages.
 - **Found:** 26 December 2026
 - **Test:** `test_pages_called_down_really_fail`
 
